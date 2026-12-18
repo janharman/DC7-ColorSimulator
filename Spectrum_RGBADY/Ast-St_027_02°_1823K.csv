@@ -1,0 +1,547 @@
+﻿Date Saved,18.12.2026 14:02:31
+Title,Ast-St_027_02°_1823K
+
+Measuring Mode,Ambient
+Viewing Angle [°],2
+Tcp [K],1823
+⊿uv,0.0040
+Illuminance [lx],3080
+
+Peak Wavelength [nm],596
+Tristimulus Value X,4070.8569
+Tristimulus Value Y,3080.9190
+Tristimulus Value Z,163.9831
+CIE1931 x,0.5565
+CIE1931 y,0.4211
+CIE1931 z,0.0224
+CIE1976 u',0.3207
+CIE1976 v',0.5461
+Dominant Wavelength [nm],589
+Purity [%],93.5
+PPFD [umolm⁻²s⁻¹],41.5
+CRI Ra,37.8
+CRI R1,29.0
+CRI R2,65.5
+CRI R3,85.1
+CRI R4,10.4
+CRI R5,19.3
+CRI R6,45.4
+CRI R7,55.7
+CRI R8,-7.8
+CRI R9,-100.0
+CRI R10,31.5
+CRI R11,-21.6
+CRI R12,-5.3
+CRI R13,31.9
+CRI R14,91.2
+CRI R15,25.6
+TM-30 Rf,48
+TM-30 Rg,70
+SSIt,33
+SSId,0
+SSI1,---
+SSI2,---
+TLCI,13
+TLMF,---
+
+Spectral Data 380[nm],0.000000000000
+Spectral Data 385[nm],0.000000000000
+Spectral Data 390[nm],0.000000000000
+Spectral Data 395[nm],0.000000000000
+Spectral Data 400[nm],0.000000000000
+Spectral Data 405[nm],0.000000000000
+Spectral Data 410[nm],0.000000000000
+Spectral Data 415[nm],0.000000000000
+Spectral Data 420[nm],0.000112278263
+Spectral Data 425[nm],0.001226204331
+Spectral Data 430[nm],0.002685822779
+Spectral Data 435[nm],0.004054871853
+Spectral Data 440[nm],0.005007352214
+Spectral Data 445[nm],0.004850491416
+Spectral Data 450[nm],0.004115303047
+Spectral Data 455[nm],0.002842968563
+Spectral Data 460[nm],0.001521246275
+Spectral Data 465[nm],0.000821705442
+Spectral Data 470[nm],0.000280312001
+Spectral Data 475[nm],0.000005913053
+Spectral Data 480[nm],0.000000533516
+Spectral Data 485[nm],0.000000000000
+Spectral Data 490[nm],0.000000000000
+Spectral Data 495[nm],0.000000000000
+Spectral Data 500[nm],0.000000000000
+Spectral Data 505[nm],0.000000000000
+Spectral Data 510[nm],0.000000000000
+Spectral Data 515[nm],0.000000000000
+Spectral Data 520[nm],0.000044801913
+Spectral Data 525[nm],0.000972470210
+Spectral Data 530[nm],0.003320650663
+Spectral Data 535[nm],0.006859619636
+Spectral Data 540[nm],0.011543377303
+Spectral Data 545[nm],0.017804546282
+Spectral Data 550[nm],0.025651412085
+Spectral Data 555[nm],0.034879416227
+Spectral Data 560[nm],0.045103948563
+Spectral Data 565[nm],0.055842187256
+Spectral Data 570[nm],0.066102184355
+Spectral Data 575[nm],0.075276687741
+Spectral Data 580[nm],0.083052240312
+Spectral Data 585[nm],0.087511457503
+Spectral Data 590[nm],0.090804725885
+Spectral Data 595[nm],0.092271871865
+Spectral Data 600[nm],0.091975107789
+Spectral Data 605[nm],0.089717991650
+Spectral Data 610[nm],0.086188040674
+Spectral Data 615[nm],0.081568360329
+Spectral Data 620[nm],0.076010890305
+Spectral Data 625[nm],0.069681279361
+Spectral Data 630[nm],0.063037008047
+Spectral Data 635[nm],0.056467615068
+Spectral Data 640[nm],0.050168182701
+Spectral Data 645[nm],0.044099844992
+Spectral Data 650[nm],0.038293316960
+Spectral Data 655[nm],0.032971795648
+Spectral Data 660[nm],0.028325598687
+Spectral Data 665[nm],0.024127231911
+Spectral Data 670[nm],0.020418265834
+Spectral Data 675[nm],0.017164681107
+Spectral Data 680[nm],0.014366348274
+Spectral Data 685[nm],0.011950200424
+Spectral Data 690[nm],0.009929400869
+Spectral Data 695[nm],0.008175959811
+Spectral Data 700[nm],0.006606212817
+Spectral Data 705[nm],0.005381092895
+Spectral Data 710[nm],0.004441902507
+Spectral Data 715[nm],0.003562973812
+Spectral Data 720[nm],0.002951628761
+Spectral Data 725[nm],0.002427835716
+Spectral Data 730[nm],0.001762952539
+Spectral Data 735[nm],0.001274762326
+Spectral Data 740[nm],0.000845067610
+Spectral Data 745[nm],0.000499212649
+Spectral Data 750[nm],0.000532013830
+Spectral Data 755[nm],0.000328966853
+Spectral Data 760[nm],0.000030827989
+Spectral Data 765[nm],0.000074638469
+Spectral Data 770[nm],0.000014268773
+Spectral Data 775[nm],0.000000000000
+Spectral Data 780[nm],0.000000000000
+
+Spectral Data 380[nm],0.000000000000
+Spectral Data 381[nm],0.000000000000
+Spectral Data 382[nm],0.000000000000
+Spectral Data 383[nm],0.000000000000
+Spectral Data 384[nm],0.000000000000
+Spectral Data 385[nm],0.000000000000
+Spectral Data 386[nm],0.000000000000
+Spectral Data 387[nm],0.000000000000
+Spectral Data 388[nm],0.000000000000
+Spectral Data 389[nm],0.000000000000
+Spectral Data 390[nm],0.000000000000
+Spectral Data 391[nm],0.000000000000
+Spectral Data 392[nm],0.000000000000
+Spectral Data 393[nm],0.000000000000
+Spectral Data 394[nm],0.000000000000
+Spectral Data 395[nm],0.000000000000
+Spectral Data 396[nm],0.000000000000
+Spectral Data 397[nm],0.000000000000
+Spectral Data 398[nm],0.000000000000
+Spectral Data 399[nm],0.000000000000
+Spectral Data 400[nm],0.000000000000
+Spectral Data 401[nm],0.000000000000
+Spectral Data 402[nm],0.000000000000
+Spectral Data 403[nm],0.000000000000
+Spectral Data 404[nm],0.000000000000
+Spectral Data 405[nm],0.000000000000
+Spectral Data 406[nm],0.000000000000
+Spectral Data 407[nm],0.000000000000
+Spectral Data 408[nm],0.000000000000
+Spectral Data 409[nm],0.000000000000
+Spectral Data 410[nm],0.000000000000
+Spectral Data 411[nm],0.000000000000
+Spectral Data 412[nm],0.000000000000
+Spectral Data 413[nm],0.000000000000
+Spectral Data 414[nm],0.000000000000
+Spectral Data 415[nm],0.000000000000
+Spectral Data 416[nm],0.000000000000
+Spectral Data 417[nm],0.000000000000
+Spectral Data 418[nm],0.000000000000
+Spectral Data 419[nm],0.000000000000
+Spectral Data 420[nm],0.000000000000
+Spectral Data 421[nm],0.000000000000
+Spectral Data 422[nm],0.000243037473
+Spectral Data 423[nm],0.000579080544
+Spectral Data 424[nm],0.000917397556
+Spectral Data 425[nm],0.001249775290
+Spectral Data 426[nm],0.001569274580
+Spectral Data 427[nm],0.001869091531
+Spectral Data 428[nm],0.002148507861
+Spectral Data 429[nm],0.002415352967
+Spectral Data 430[nm],0.002678107703
+Spectral Data 431[nm],0.002944978653
+Spectral Data 432[nm],0.003220290178
+Spectral Data 433[nm],0.003505367553
+Spectral Data 434[nm],0.003801451297
+Spectral Data 435[nm],0.004108254332
+Spectral Data 436[nm],0.004409842193
+Spectral Data 437[nm],0.004684414249
+Spectral Data 438[nm],0.004910274874
+Spectral Data 439[nm],0.005070352927
+Spectral Data 440[nm],0.005163948052
+Spectral Data 441[nm],0.005195483100
+Spectral Data 442[nm],0.005169392563
+Spectral Data 443[nm],0.005092938431
+Spectral Data 444[nm],0.004982415587
+Spectral Data 445[nm],0.004855856299
+Spectral Data 446[nm],0.004731253721
+Spectral Data 447[nm],0.004617618863
+Spectral Data 448[nm],0.004502354655
+Spectral Data 449[nm],0.004369567614
+Spectral Data 450[nm],0.004203435965
+Spectral Data 451[nm],0.003995167091
+Spectral Data 452[nm],0.003748893505
+Spectral Data 453[nm],0.003470136318
+Spectral Data 454[nm],0.003164501162
+Spectral Data 455[nm],0.002841543639
+Spectral Data 456[nm],0.002516372362
+Spectral Data 457[nm],0.002204513643
+Spectral Data 458[nm],0.001921199961
+Spectral Data 459[nm],0.001673869090
+Spectral Data 460[nm],0.001461529406
+Spectral Data 461[nm],0.001282768906
+Spectral Data 462[nm],0.001135946601
+Spectral Data 463[nm],0.001015556045
+Spectral Data 464[nm],0.000912871095
+Spectral Data 465[nm],0.000819067471
+Spectral Data 466[nm],0.000725585560
+Spectral Data 467[nm],0.000626903609
+Spectral Data 468[nm],0.000519442954
+Spectral Data 469[nm],0.000399656419
+Spectral Data 470[nm],0.000265680836
+Spectral Data 471[nm],0.000129369088
+Spectral Data 472[nm],0.000009258045
+Spectral Data 473[nm],0.000000000000
+Spectral Data 474[nm],0.000000000000
+Spectral Data 475[nm],0.000000000000
+Spectral Data 476[nm],0.000000000000
+Spectral Data 477[nm],0.000000000000
+Spectral Data 478[nm],0.000000000000
+Spectral Data 479[nm],0.000000000000
+Spectral Data 480[nm],0.000002667206
+Spectral Data 481[nm],0.000000000000
+Spectral Data 482[nm],0.000000000000
+Spectral Data 483[nm],0.000000000000
+Spectral Data 484[nm],0.000000000000
+Spectral Data 485[nm],0.000000000000
+Spectral Data 486[nm],0.000000000000
+Spectral Data 487[nm],0.000000000000
+Spectral Data 488[nm],0.000000000000
+Spectral Data 489[nm],0.000000000000
+Spectral Data 490[nm],0.000000000000
+Spectral Data 491[nm],0.000000000000
+Spectral Data 492[nm],0.000000000000
+Spectral Data 493[nm],0.000000000000
+Spectral Data 494[nm],0.000000000000
+Spectral Data 495[nm],0.000000000000
+Spectral Data 496[nm],0.000000000000
+Spectral Data 497[nm],0.000000000000
+Spectral Data 498[nm],0.000000000000
+Spectral Data 499[nm],0.000000000000
+Spectral Data 500[nm],0.000000000000
+Spectral Data 501[nm],0.000000000000
+Spectral Data 502[nm],0.000000000000
+Spectral Data 503[nm],0.000000000000
+Spectral Data 504[nm],0.000000000000
+Spectral Data 505[nm],0.000000000000
+Spectral Data 506[nm],0.000000000000
+Spectral Data 507[nm],0.000000000000
+Spectral Data 508[nm],0.000000000000
+Spectral Data 509[nm],0.000000000000
+Spectral Data 510[nm],0.000000000000
+Spectral Data 511[nm],0.000000000000
+Spectral Data 512[nm],0.000000000000
+Spectral Data 513[nm],0.000000000000
+Spectral Data 514[nm],0.000000000000
+Spectral Data 515[nm],0.000000000000
+Spectral Data 516[nm],0.000000000000
+Spectral Data 517[nm],0.000000000000
+Spectral Data 518[nm],0.000000000000
+Spectral Data 519[nm],0.000000000000
+Spectral Data 520[nm],0.000000000000
+Spectral Data 521[nm],0.000000000000
+Spectral Data 522[nm],0.000014638150
+Spectral Data 523[nm],0.000263151334
+Spectral Data 524[nm],0.000550458499
+Spectral Data 525[nm],0.000878301624
+Spectral Data 526[nm],0.001249524998
+Spectral Data 527[nm],0.001667142846
+Spectral Data 528[nm],0.002134156879
+Spectral Data 529[nm],0.002652206924
+Spectral Data 530[nm],0.003220361192
+Spectral Data 531[nm],0.003837401047
+Spectral Data 532[nm],0.004502105061
+Spectral Data 533[nm],0.005213078111
+Spectral Data 534[nm],0.005968677346
+Spectral Data 535[nm],0.006767238956
+Spectral Data 536[nm],0.007607203443
+Spectral Data 537[nm],0.008489928208
+Spectral Data 538[nm],0.009420009330
+Spectral Data 539[nm],0.010402208194
+Spectral Data 540[nm],0.011441288516
+Spectral Data 541[nm],0.012541991659
+Spectral Data 542[nm],0.013709044084
+Spectral Data 543[nm],0.014947170392
+Spectral Data 544[nm],0.016260584816
+Spectral Data 545[nm],0.017648261040
+Spectral Data 546[nm],0.019105667248
+Spectral Data 547[nm],0.020628180355
+Spectral Data 548[nm],0.022211099043
+Spectral Data 549[nm],0.023850820959
+Spectral Data 550[nm],0.025544110686
+Spectral Data 551[nm],0.027287675068
+Spectral Data 552[nm],0.029078673571
+Spectral Data 553[nm],0.030916875228
+Spectral Data 554[nm],0.032803278416
+Spectral Data 555[nm],0.034738902003
+Spectral Data 556[nm],0.036723952740
+Spectral Data 557[nm],0.038754284382
+Spectral Data 558[nm],0.040824130177
+Spectral Data 559[nm],0.042927730829
+Spectral Data 560[nm],0.045058909804
+Spectral Data 561[nm],0.047209553421
+Spectral Data 562[nm],0.049370959401
+Spectral Data 563[nm],0.051534440368
+Spectral Data 564[nm],0.053691457957
+Spectral Data 565[nm],0.055834468454
+Spectral Data 566[nm],0.057956099510
+Spectral Data 567[nm],0.060048971325
+Spectral Data 568[nm],0.062107391655
+Spectral Data 569[nm],0.064130865037
+Spectral Data 570[nm],0.066120021045
+Spectral Data 571[nm],0.068075500429
+Spectral Data 572[nm],0.069997563958
+Spectral Data 573[nm],0.071885474026
+Spectral Data 574[nm],0.073738321662
+Spectral Data 575[nm],0.075555108488
+Spectral Data 576[nm],0.077325642109
+Spectral Data 577[nm],0.079019308090
+Spectral Data 578[nm],0.080602377653
+Spectral Data 579[nm],0.082041285932
+Spectral Data 580[nm],0.083319328725
+Spectral Data 581[nm],0.084451340139
+Spectral Data 582[nm],0.085455812514
+Spectral Data 583[nm],0.086351186037
+Spectral Data 584[nm],0.087153233588
+Spectral Data 585[nm],0.087873458862
+Spectral Data 586[nm],0.088522985578
+Spectral Data 587[nm],0.089112937450
+Spectral Data 588[nm],0.089655533433
+Spectral Data 589[nm],0.090164452791
+Spectral Data 590[nm],0.090653479099
+Spectral Data 591[nm],0.091135866940
+Spectral Data 592[nm],0.091602630913
+Spectral Data 593[nm],0.092017307878
+Spectral Data 594[nm],0.092341892421
+Spectral Data 595[nm],0.092539295554
+Spectral Data 596[nm],0.092599429190
+Spectral Data 597[nm],0.092542991042
+Spectral Data 598[nm],0.092392340302
+Spectral Data 599[nm],0.092169493437
+Spectral Data 600[nm],0.091887384653
+Spectral Data 601[nm],0.091549396515
+Spectral Data 602[nm],0.091158479452
+Spectral Data 603[nm],0.090717561543
+Spectral Data 604[nm],0.090228736401
+Spectral Data 605[nm],0.089693278074
+Spectral Data 606[nm],0.089112482965
+Spectral Data 607[nm],0.088487438858
+Spectral Data 608[nm],0.087816670537
+Spectral Data 609[nm],0.087096296251
+Spectral Data 610[nm],0.086322292686
+Spectral Data 611[nm],0.085490927100
+Spectral Data 612[nm],0.084603540599
+Spectral Data 613[nm],0.083665788174
+Spectral Data 614[nm],0.082683458924
+Spectral Data 615[nm],0.081662200391
+Spectral Data 616[nm],0.080605231225
+Spectral Data 617[nm],0.079513855278
+Spectral Data 618[nm],0.078389324248
+Spectral Data 619[nm],0.077232889831
+Spectral Data 620[nm],0.076045848429
+Spectral Data 621[nm],0.074829511344
+Spectral Data 622[nm],0.073585182428
+Spectral Data 623[nm],0.072314336896
+Spectral Data 624[nm],0.071020111442
+Spectral Data 625[nm],0.069706782699
+Spectral Data 626[nm],0.068378679454
+Spectral Data 627[nm],0.067040227354
+Spectral Data 628[nm],0.065697044134
+Spectral Data 629[nm],0.064355500042
+Spectral Data 630[nm],0.063022002578
+Spectral Data 631[nm],0.061702352017
+Spectral Data 632[nm],0.060396060348
+Spectral Data 633[nm],0.059098951519
+Spectral Data 634[nm],0.057806797326
+Spectral Data 635[nm],0.056515894830
+Spectral Data 636[nm],0.055226668715
+Spectral Data 637[nm],0.053941730410
+Spectral Data 638[nm],0.052663706243
+Spectral Data 639[nm],0.051394999027
+Spectral Data 640[nm],0.050136283040
+Spectral Data 641[nm],0.048887550831
+Spectral Data 642[nm],0.047648794949
+Spectral Data 643[nm],0.046420156956
+Spectral Data 644[nm],0.045202728361
+Spectral Data 645[nm],0.043997868896
+Spectral Data 646[nm],0.042806927115
+Spectral Data 647[nm],0.041631326079
+Spectral Data 648[nm],0.040472730994
+Spectral Data 649[nm],0.039332862943
+Spectral Data 650[nm],0.038213454187
+Spectral Data 651[nm],0.037116006017
+Spectral Data 652[nm],0.036041352898
+Spectral Data 653[nm],0.034990184009
+Spectral Data 654[nm],0.033963192254
+Spectral Data 655[nm],0.032960698009
+Spectral Data 656[nm],0.031981952488
+Spectral Data 657[nm],0.031026085839
+Spectral Data 658[nm],0.030092218891
+Spectral Data 659[nm],0.029179133475
+Spectral Data 660[nm],0.028284983709
+Spectral Data 661[nm],0.027407838032
+Spectral Data 662[nm],0.026545790955
+Spectral Data 663[nm],0.025698868558
+Spectral Data 664[nm],0.024870116264
+Spectral Data 665[nm],0.024062834680
+Spectral Data 666[nm],0.023280287161
+Spectral Data 667[nm],0.022523170337
+Spectral Data 668[nm],0.021788923070
+Spectral Data 669[nm],0.021074807271
+Spectral Data 670[nm],0.020378176123
+Spectral Data 671[nm],0.019698429853
+Spectral Data 672[nm],0.019036961719
+Spectral Data 673[nm],0.018395245075
+Spectral Data 674[nm],0.017774537206
+Spectral Data 675[nm],0.017172886059
+Spectral Data 676[nm],0.016585938632
+Spectral Data 677[nm],0.016009282321
+Spectral Data 678[nm],0.015439162962
+Spectral Data 679[nm],0.014878107235
+Spectral Data 680[nm],0.014332157560
+Spectral Data 681[nm],0.013807393610
+Spectral Data 682[nm],0.013308754191
+Spectral Data 683[nm],0.012833601795
+Spectral Data 684[nm],0.012376160361
+Spectral Data 685[nm],0.011930646375
+Spectral Data 686[nm],0.011492811143
+Spectral Data 687[nm],0.011065713130
+Spectral Data 688[nm],0.010654720478
+Spectral Data 689[nm],0.010265205987
+Spectral Data 690[nm],0.009899797849
+Spectral Data 691[nm],0.009551386349
+Spectral Data 692[nm],0.009210702032
+Spectral Data 693[nm],0.008868480101
+Spectral Data 694[nm],0.008519507013
+Spectral Data 695[nm],0.008169068024
+Spectral Data 696[nm],0.007824080996
+Spectral Data 697[nm],0.007491443306
+Spectral Data 698[nm],0.007175346371
+Spectral Data 699[nm],0.006874686573
+Spectral Data 700[nm],0.006587769836
+Spectral Data 701[nm],0.006312934682
+Spectral Data 702[nm],0.006050203927
+Spectral Data 703[nm],0.005802028347
+Spectral Data 704[nm],0.005571050104
+Spectral Data 705[nm],0.005359739065
+Spectral Data 706[nm],0.005166349001
+Spectral Data 707[nm],0.004984580912
+Spectral Data 708[nm],0.004807891324
+Spectral Data 709[nm],0.004630015697
+Spectral Data 710[nm],0.004448660649
+Spectral Data 711[nm],0.004264426418
+Spectral Data 712[nm],0.004077972844
+Spectral Data 713[nm],0.003890509252
+Spectral Data 714[nm],0.003706930205
+Spectral Data 715[nm],0.003533648560
+Spectral Data 716[nm],0.003377080429
+Spectral Data 717[nm],0.003241812577
+Spectral Data 718[nm],0.003126024269
+Spectral Data 719[nm],0.003026450053
+Spectral Data 720[nm],0.002939802129
+Spectral Data 721[nm],0.002860978711
+Spectral Data 722[nm],0.002781332005
+Spectral Data 723[nm],0.002691756468
+Spectral Data 724[nm],0.002583391033
+Spectral Data 725[nm],0.002454565139
+Spectral Data 726[nm],0.002311802236
+Spectral Data 727[nm],0.002162071178
+Spectral Data 728[nm],0.002012218814
+Spectral Data 729[nm],0.001867942512
+Spectral Data 730[nm],0.001734162332
+Spectral Data 731[nm],0.001615773654
+Spectral Data 732[nm],0.001516395132
+Spectral Data 733[nm],0.001431903918
+Spectral Data 734[nm],0.001355239539
+Spectral Data 735[nm],0.001279335120
+Spectral Data 736[nm],0.001198819489
+Spectral Data 737[nm],0.001113824546
+Spectral Data 738[nm],0.001025596634
+Spectral Data 739[nm],0.000935381046
+Spectral Data 740[nm],0.000844320515
+Spectral Data 741[nm],0.000753374770
+Spectral Data 742[nm],0.000663484330
+Spectral Data 743[nm],0.000575775804
+Spectral Data 744[nm],0.000496882712
+Spectral Data 745[nm],0.000439094962
+Spectral Data 746[nm],0.000414915849
+Spectral Data 747[nm],0.000434716814
+Spectral Data 748[nm],0.000486728764
+Spectral Data 749[nm],0.000545708579
+Spectral Data 750[nm],0.000586200680
+Spectral Data 751[nm],0.000587280374
+Spectral Data 752[nm],0.000552527723
+Spectral Data 753[nm],0.000493769243
+Spectral Data 754[nm],0.000422833575
+Spectral Data 755[nm],0.000347433612
+Spectral Data 756[nm],0.000263405236
+Spectral Data 757[nm],0.000164454221
+Spectral Data 758[nm],0.000044457323
+Spectral Data 759[nm],0.000000000000
+Spectral Data 760[nm],0.000000000000
+Spectral Data 761[nm],0.000000000000
+Spectral Data 762[nm],0.000000000000
+Spectral Data 763[nm],0.000000000000
+Spectral Data 764[nm],0.000045427179
+Spectral Data 765[nm],0.000148158404
+Spectral Data 766[nm],0.000162464275
+Spectral Data 767[nm],0.000097446551
+Spectral Data 768[nm],0.000000000000
+Spectral Data 769[nm],0.000000000000
+Spectral Data 770[nm],0.000000000000
+Spectral Data 771[nm],0.000000000000
+Spectral Data 772[nm],0.000000000000
+Spectral Data 773[nm],0.000000000000
+Spectral Data 774[nm],0.000000000000
+Spectral Data 775[nm],0.000000000000
+Spectral Data 776[nm],0.000000000000
+Spectral Data 777[nm],0.000000000000
+Spectral Data 778[nm],0.000000000000
+Spectral Data 779[nm],0.000000000000
+Spectral Data 780[nm],0.000000000000
+
+TM-30 Color Vector Graphic,Reference Illuminant x,Reference Illuminant y,Measured Illuminant x,Measured Illuminant y
+bin1,0,9834828,0,1810014,0,6887548,0,07577928
+bin2,0,8329914,0,5532859,0,4482154,0,5479762
+bin3,0,4900061,0,871719,0,09128135,0,8868686
+bin4,0,171092,0,9852551,-0,1238114,1,123347
+bin5,-0,1909395,0,9816018,-0,2885891,1,128038
+bin6,-0,6046275,0,7965084,-0,5245208,0,940083
+bin7,-0,8383516,0,5451298,-0,5958565,0,745416
+bin8,-0,9802289,0,1978668,-0,5371836,0,4459155
+bin9,-0,9653311,-0,2610283,-0,6337773,-0,1298313
+bin10,-0,7959452,-0,6053687,-0,3424336,-0,5913329
+bin11,-0,5185515,-0,8550464,-0,06002834,-0,8963805
+bin12,-0,2268784,-0,9739231,0,1214932,-0,9535994
+bin13,0,1866202,-0,9824321,0,2426811,-1,008147
+bin14,0,4905627,-0,8714059,0,2744808,-1,040936
+bin15,0,8411885,-0,540742,0,6836379,-0,7565916
+bin16,0,9803882,-0,197076,0,6976632,-0,3891856
